@@ -1,0 +1,23 @@
+{
+  "devices": {
+    "captureDevice": "CABLE Input",
+    "renderDevice": "default"
+  },
+  "detection": {
+    "matchThreshold": 0.65,
+    "windowSizeSeconds": 3.0,
+    "minConsecutiveMatches": 2,
+    "silenceTimeoutSeconds": 2.0
+  },
+  "songMappings": [
+    {
+      "id": "trigger1",
+      "name": "Example: Replace Trigger Song with Replacement",
+      "triggerFile": "triggers/trigger_song.wav",
+      "replacementFile": "replacements/replacement_song.wav",
+      "enabled": false
+    }
+  ],
+  "latencyMs": 50,
+  "verbose": false
+}

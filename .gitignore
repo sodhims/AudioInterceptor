@@ -1,0 +1,45 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results
+TestResults/
+
+# Publish output
+publish/
+
+# User-specific files
+*.rsuser
+*.csproj.user
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Audio files (user content)
+triggers/
+replacements/
+*.wav
+*.mp3
+*.flac
+
+# Keep example config but not user overrides
+!src/AudioInterceptor/config.json
+config.local.json
